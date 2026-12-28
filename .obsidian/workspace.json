@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lectures/1-Intro in Embedded AI.md",
+                "file": "Lectures/2-Data, Mathematics & DSP.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1-Intro in Embedded AI"
+              "title": "2-Data, Mathematics & DSP"
             }
           }
         ]
@@ -187,17 +190,18 @@
   },
   "active": "705e70715aee0386",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261222170811.png",
-    "Attachments/Pasted image 20261222170747.png",
-    "Attachments/Pasted image 20261222170726.png",
-    "Attachments/Pasted image 20261222170545.png",
-    "Attachments/Pasted image 20261222170534.png",
-    "Attachments/Pasted image 20261222170517.png",
-    "Attachments/Pasted image 20261222170449.png",
-    "Attachments/Pasted image 20261222170403.png",
-    "Attachments/Pasted image 20261222170255.png",
-    "Attachments/Pasted image 20261222165948.png",
-    "Attachments/Pasted image 20261222165854.png",
+    "Attachments/Pasted image 20261228070215.png",
+    "Attachments/Pasted image 20261228070204.png",
+    "Attachments/Pasted image 20261228070126.png",
+    "Attachments/Pasted image 20261228070054.png",
+    "Attachments/Pasted image 20261228070004.png",
+    "Attachments/Pasted image 20261228065930.png",
+    "Attachments/Pasted image 20261228065856.png",
+    "Attachments/Pasted image 20261228065846.png",
+    "Attachments/Pasted image 20261228065829.png",
+    "Attachments/Pasted image 20261228065820.png",
+    "Attachments/Pasted image 20261228065735.png",
+    "Lectures/2-Data, Mathematics & DSP.md",
     "Lectures/1-Intro in Embedded AI.md",
     "Attachments",
     "Lectures"
