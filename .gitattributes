@@ -3,3 +3,4 @@
 *.jpeg filter=lfs diff=lfs merge=lfs -text
 *.webp filter=lfs diff=lfs merge=lfs -text
 LABS/Session3/electronics_sales_dirty.csv filter=lfs diff=lfs merge=lfs -text
+Tasks/Task1/sound_data.csv filter=lfs diff=lfs merge=lfs -text
